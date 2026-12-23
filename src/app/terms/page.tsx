@@ -39,7 +39,7 @@ export default function TermsOfService() {
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">2. Google Account Permissions &amp; Data Ownership</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            To use the core tracking features of Vehicle Maintenance App, you authorise the app to access your basic Google profile, create and manage spreadsheets created for this app via the Google Sheets API, and store app-created spreadsheets and uploaded receipt images via the Google Drive <code>drive.file</code> permission.
+                            To use the core tracking features of Vehicle Maintenance App, you authorise the app to access your basic Google profile and use the Google Drive <code>drive.file</code> permission to create, read, and update only the spreadsheets and uploaded receipt images created by this app inside your Google Drive.
                         </p>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
                             You retain full ownership of all files created in your Google Drive and may revoke the app&apos;s access at any time through your Google Account Permissions page. We are not responsible for accidental deletion or modification of files performed directly inside your Google Drive.

@@ -206,7 +206,7 @@ export function LandingPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
             <div className="p-4 rounded-2xl bg-zinc-950/60 border border-zinc-800/70 space-y-1.5">
               <h3 className="font-semibold text-white">Google Profile &amp; Email</h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
@@ -215,19 +215,14 @@ export function LandingPage() {
               </p>
             </div>
             <div className="p-4 rounded-2xl bg-zinc-950/60 border border-zinc-800/70 space-y-1.5">
-              <h3 className="font-semibold text-white">Google Sheets</h3>
-              <p className="text-xs text-zinc-400 leading-relaxed">
-                Used to create, read, and update your personal{" "}
-                <span className="text-zinc-200">Vehicle Maintenance App Data</span>{" "}
-                spreadsheet and shared link records.
-              </p>
-            </div>
-            <div className="p-4 rounded-2xl bg-zinc-950/60 border border-zinc-800/70 space-y-1.5">
               <h3 className="font-semibold text-white">Google Drive (App Files Only)</h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
-                Uses the narrow <code className="text-blue-300">drive.file</code>{" "}
-                permission to manage only the spreadsheets and uploaded receipt
-                images created by this app.
+                Uses the non-sensitive{" "}
+                <code className="text-blue-300">drive.file</code> permission to
+                create, read, and update only the{" "}
+                <span className="text-zinc-200">Vehicle Maintenance App Data</span>{" "}
+                spreadsheet, blocklist sheet, and receipt images created by this
+                app — never unrelated files in your Drive.
               </p>
             </div>
           </div>

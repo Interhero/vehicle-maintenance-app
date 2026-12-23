@@ -39,10 +39,7 @@ export default function PrivacyPolicy() {
                                 <strong>Google Profile &amp; Email (<code>openid</code>, <code>email</code>, <code>profile</code>):</strong> Used to authenticate your account, identify your session, and display your name on your dashboard.
                             </li>
                             <li>
-                                <strong>Google Sheets (<code>https://www.googleapis.com/auth/spreadsheets</code>):</strong> Used to create, read, and update your personal <em>Vehicle Maintenance App Data</em> spreadsheet, vehicle registry, maintenance logs, and shared link status inside your own Google Drive.
-                            </li>
-                            <li>
-                                <strong>Google Drive — App Files Only (<code>https://www.googleapis.com/auth/drive.file</code>):</strong> Used strictly to create and manage spreadsheets and uploaded service receipt images created by this app inside your personal Google Drive. We do not access unrelated files in your Google Drive.
+                                <strong>Google Drive — App Files Only (<code>https://www.googleapis.com/auth/drive.file</code>):</strong> Used strictly to create, read, and update only the specific files created by this app inside your personal Google Drive — namely your <em>Vehicle Maintenance App Data</em> spreadsheet, <em>Vehicle Maintenance Blocklist</em> spreadsheet, and uploaded service receipt images. We do not access unrelated files or spreadsheets in your Google Drive.
                             </li>
                         </ul>
                     </div>
