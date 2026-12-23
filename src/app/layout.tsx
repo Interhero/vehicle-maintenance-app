@@ -29,7 +29,8 @@ export const metadata: Metadata = {
   appleWebApp: {
     title: "Vehicle Maintenance App",
   },
-  description: "Vehicle maintenance tracking app",
+  description:
+    "Track vehicle maintenance history, mileage, receipt uploads, and roadtax/insurance reminders synced directly to your personal Google Drive and Google Sheets.",
   verification: {
     google: "KliH5w7irmchmxH_rgXNyZWBlfadJ_OHaj7xBRI39SM",
   },

@@ -48,7 +48,7 @@ export function LaunchingScreen() {
 
                 {/* Typography */}
                 <h1 className="text-3xl font-black text-white tracking-tight mb-3 text-center animate-in fade-in slide-in-from-bottom-3 duration-1000 delay-300 ease-out fill-mode-both">
-                    Vehicle <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Tracker</span>
+                    Vehicle Maintenance <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">App</span>
                 </h1>
 
                 {/* Progress Bar & Status Text */}

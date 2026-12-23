@@ -21,7 +21,9 @@ export default function TermsOfService() {
                             <FileText className="w-6 h-6 text-blue-500" />
                             Terms of Service
                         </h1>
-                        <p className="text-sm text-zinc-500 dark:text-zinc-400 mt-1">Last updated: March 2026</p>
+                        <p className="text-sm text-zinc-500 dark:text-zinc-400 mt-1">
+                            Vehicle Maintenance App &middot; Last updated: December 2026
+                        </p>
                     </div>
                 </header>
 
@@ -30,42 +32,52 @@ export default function TermsOfService() {
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">1. Agreement to Terms</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            By accessing or using our application, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you are prohibited from using or accessing this application.
+                            By accessing or using <strong>Vehicle Maintenance App</strong>, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you should not use this application.
                         </p>
                     </div>
 
                     <div className="space-y-4">
-                        <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">2. Use License & Permissions</h2>
+                        <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">2. Google Account Permissions &amp; Data Ownership</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            In order to use the core features of the application, you must grant the necessary Google Drive permissions.
-                            You explicitly authorize this application to read, write, and modify spreadsheet documents created by this application within your personal Google Drive.
-                            We are not responsible for any accidental deletion or corruption of data inside your Google Drive.
+                            To use the core tracking features of Vehicle Maintenance App, you authorise the app to access your basic Google profile, create and manage spreadsheets created for this app via the Google Sheets API, and store app-created spreadsheets and uploaded receipt images via the Google Drive <code>drive.file</code> permission.
+                        </p>
+                        <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
+                            You retain full ownership of all files created in your Google Drive and may revoke the app&apos;s access at any time through your Google Account Permissions page. We are not responsible for accidental deletion or modification of files performed directly inside your Google Drive.
                         </p>
                     </div>
 
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">3. Disclaimer</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            The materials on this application are provided on an 'as is' basis. We make no warranties, expressed or implied, and hereby disclaim and negate all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
-                            Furthermore, the service mileage calculations and predictive suggestions are for informational reference only. You should always consult with certified mechanics for professional vehicle maintenance.
+                            Vehicle Maintenance App is provided on an &ldquo;as is&rdquo; basis without warranties of any kind, whether expressed or implied, including merchantability, fitness for a particular purpose, or non-infringement. Service mileage intervals, reminders, and workshop routing suggestions are for informational reference only. Always consult a qualified mechanic for professional vehicle servicing and safety advice.
                         </p>
                     </div>
 
                     <div className="space-y-4">
                         <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">4. Limitations of Liability</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            In no event shall the developer or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption, or vehicle breakdown) arising out of the use or inability to use the application or the calculations provided therein.
+                            In no event shall the developer be liable for any damages (including loss of data, missed renewals, service expenses, or vehicle breakdowns) arising out of the use or inability to use Vehicle Maintenance App.
                         </p>
                     </div>
 
                     <div className="space-y-4">
-                        <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">5. Modifications</h2>
+                        <h2 className="text-xl font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-800 pb-2">5. Modifications &amp; Privacy</h2>
                         <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                            We may revise these terms of service for the application at any time without notice. By using this application you are agreeing to be bound by the then-current version of these terms.
+                            We may revise these Terms of Service from time to time. Continued use of the application constitutes acceptance of the updated terms. Please also review our{" "}
+                            <Link href="/privacy" className="text-blue-600 dark:text-blue-400 underline">
+                                Privacy Policy
+                            </Link>{" "}
+                            for details on how we handle Google user data.
                         </p>
                     </div>
 
                 </section>
+
+                <footer className="flex items-center justify-center gap-6 text-xs text-zinc-500 pb-4">
+                    <Link href="/" className="hover:text-zinc-900 dark:hover:text-white transition-colors">Home</Link>
+                    <span>&middot;</span>
+                    <Link href="/privacy" className="hover:text-zinc-900 dark:hover:text-white transition-colors">Privacy Policy</Link>
+                </footer>
 
             </div>
         </div>

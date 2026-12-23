@@ -7,45 +7,61 @@ import { AnimatedCar } from "@/components/AnimatedStatusIcons";
 
 export function SplashScreen() {
     const { data: session, status } = useSession();
-    const [showWelcome, setShowWelcome] = useState(true);
+    const [showWelcome, setShowWelcome] = useState(false);
     const [welcomeFading, setWelcomeFading] = useState(false);
     const [charIndex, setCharIndex] = useState(0);
 
     const userName = session?.user?.name || "";
     const prefix = session ? "Welcome Back, " : "";
-    const namePart = session ? userName : "Vehicle Maintenance Record";
+    const namePart = session ? userName : "Vehicle Maintenance App";
     const suffix = session ? "!" : "";
     const fullText = prefix + namePart + suffix;
 
     useEffect(() => {
+        // Only show the welcome splash overlay for authenticated users so public
+        // pages (login, privacy policy, terms, shared links) are immediately visible.
+        if (status !== "authenticated") {
+            setShowWelcome(false);
+            return;
+        }
+
         // Check if the welcome screen was already shown in this session
         if (sessionStorage.getItem("welcomeShown")) {
             setShowWelcome(false);
             return;
         }
 
-        if (status !== "loading") {
-            let i = 0;
-            const typingInterval = setInterval(() => {
-                i++;
-                setCharIndex(i);
+        setShowWelcome(true);
+        setWelcomeFading(false);
+        setCharIndex(0);
 
-                if (i >= fullText.length) {
-                    clearInterval(typingInterval);
+        let i = 0;
+        let fadeTimer: ReturnType<typeof setTimeout> | undefined;
+        let hideTimer: ReturnType<typeof setTimeout> | undefined;
 
-                    // After typing finishes, wait 1s then fade out natively to the homepage
-                    setTimeout(() => {
-                        setWelcomeFading(true);
-                        setTimeout(() => {
-                            setShowWelcome(false);
-                            sessionStorage.setItem("welcomeShown", "true");
-                        }, 700);
-                    }, 1000);
-                }
-            }, 60); // Clean 60ms typing speed
+        const typingInterval = setInterval(() => {
+            i++;
+            setCharIndex(i);
 
-            return () => clearInterval(typingInterval);
-        }
+            if (i >= fullText.length) {
+                clearInterval(typingInterval);
+
+                // After typing finishes, wait 1s then fade out natively to the homepage
+                fadeTimer = setTimeout(() => {
+                    setWelcomeFading(true);
+                    hideTimer = setTimeout(() => {
+                        setShowWelcome(false);
+                        sessionStorage.setItem("welcomeShown", "true");
+                    }, 700);
+                }, 1000);
+            }
+        }, 60); // Clean 60ms typing speed
+
+        return () => {
+            clearInterval(typingInterval);
+            if (fadeTimer) clearTimeout(fadeTimer);
+            if (hideTimer) clearTimeout(hideTimer);
+        };
     }, [status, fullText]);
 
     if (!showWelcome) return null;
